@@ -4,7 +4,7 @@
 
 > A separate Windows public release is being prepared and is expected soon. This README covers the Android release only.
 
-> This is the first public release, please report the bugs so I can fix them sooner rather than later.
+> As this is still in early stages of development,  expect some bugs (please read the release notes or Github Discussions for more details, bugs reports and future roadmap). 
 
 ## Download
 
