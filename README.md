@@ -8,7 +8,7 @@
 
 ## Download
 
-**Android release:** TwoD Studio **1.6.2** (build **29**)
+**Android release:** TwoD Studio **1.6.8** (build **35**)
 
 
 [Download the latest Android APK](https://github.com/WickedDarko/TwoD-Studio/releases)
@@ -84,7 +84,6 @@ The in-app **Literature** page opens the practical User Guide, with step-by-step
 3. Review the Android install prompt and install TwoD Studio.
 4. Open the app and rotate the device to landscape if needed.
 
-This direct-download APK is signed with the project's debug key, not a Play Store signing key. It is intended for direct APK distribution.
 
 ## Privacy
 
