@@ -1,11 +1,21 @@
 [
   {
-    "title": "TwoD Studio v1.6.2 - Build 29: Known Issues and Future Roadmap",
-    "url": "https://github.com/WickedDarko/TwoD-Studio/discussions/1",
+    "title": "TwoD Studio v1.6.8 (Build 35) - FX & Stability Update",
+    "url": "https://github.com/WickedDarko/TwoD-Studio-2D-Animation-Suite/discussions/2",
     "category": "Announcements",
     "author": "WickedDarko",
+    "createdAt": "2026-12-07T05:42:21Z",
+    "updatedAt": "2026-12-07T05:42:21Z",
+    "comments": 0,
+    "excerpt": "TwoD Studio v1.6.8 (Build 35) - FX Update, Stability & Bugfix This update is mostly about making the app safe to build real projects in, plus the FX features that were finished ear"
+  },
+  {
+    "title": "TwoD Studio v1.6.2 - Build 29: Known Issues and Future Roadmap",
+    "url": "https://github.com/WickedDarko/TwoD-Studio-2D-Animation-Suite/discussions/1",
+    "category": "Announcements",
+    "author": "admin",
     "createdAt": "2026-11-29T01:10:54Z",
-    "updatedAt": "2026-11-29T01:20:34Z",
+    "updatedAt": "2026-11-29T01:24:51Z",
     "comments": 0,
     "excerpt": "TwoD Studio is a free, personal project. It has a complex engine, and as it is still in the early development stages, it currently has some known defects. Read this thread so you d"
   }
