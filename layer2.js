@@ -6,7 +6,7 @@
 // =========================================================================
 (function () {
   const OWNER = 'WickedDarko';
-  const REPO = 'TwoD-Studio';
+  const REPO = 'TwoD-Studio-2D-Animation-Suite';
 
   // Editable Windows Sub-Plane Cards (swap in real specs, screenshots & dates as you announce them)
   const WINDOWS_CARDS = [
