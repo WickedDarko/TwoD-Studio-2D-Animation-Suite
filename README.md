@@ -95,30 +95,39 @@ Read the [Android privacy policy](PRIVACY.md) for details.
 ## FAQ
 
 **What is TwoD Studio?**
+
 A free, touch-first 2D and 2.5D animation app for Android. You can draw your own artwork, animate it frame by frame, or rig it with bones and animate it over time. You can add effects and audio, and export finished animations.
 
 **Is it free, and is it on Google Play?**
+
 It's free. It isn't on Google Play at the moment. It's distributed as an APK through GitHub and itch.io. It is a personal project, not an open-source release, and no source-code license is granted.
 
 **Can I draw and animate frame by frame?**
+
 Yes. You can draw directly on the screen and keep the drawing as a frame-by-frame animation, keep it as a permanent drawing on the scene, or convert it into a sprite that you can rig and animate with bones. A dedicated sprite drawing studio is also built in for creating and editing your own artwork.
 
 **How is it different from other animation apps?**
+
 It combines hand-drawn animation with skeletal rigging in one app. You can draw frame by frame, or build a skeleton and move it with FK and IK, keyframes, mesh deformation, smartbones, shader fx, spline chains and spring motion. You can also draw something and turn it into a rigged character.
 
 **Can I use my own characters and artwork?**
+
 Yes. You can draw in the built-in sprite studio, import your own images and audio through Android's file picker, or use a supported character ZIP pack. Bundled characters, props and backgrounds are also included.
 
 **Can I use it for game sprites?**
+
 Yes. It exports sprite sheets with frame data, and PNG sequences can keep transparency.
 
 **Can I use the videos I make commercially?**
+
 Yes, you can use the animations you export, including commercially.
 
 **Is there a Windows version?**
+
 A Windows release is being prepared. This page covers the Android app.
 
 **Is it stable?**
+
 It's in early development, so you may hit bugs. Please report them in GitHub Discussions or at twod_studio@proton.me.
 
 
