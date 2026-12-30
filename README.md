@@ -8,7 +8,7 @@
 
 ## Download
 
-**Android release:** TwoD Studio **1.6.8** (build **35**)
+**Android release:** TwoD Studio **1.7.2** (build **39**)
 
 
 [Download the latest Android APK](https://github.com/WickedDarko/TwoD-Studio/releases)
